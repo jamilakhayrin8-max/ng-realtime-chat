@@ -1,3 +1,8 @@
+NAME: NUR JAMILA KHAYRIN BINTI AZIZ
+STUDENT ID: 2024803278
+GROUP: CDCS2703B
+LECTURER NAME: SIR MUHAMMAD ATIF RAMLAN
+PROJECT BACKGROUND: The rapid growth of web technologies has increased the demand for real-time applications, especially in areas such as online communication, collaboration tools, and messaging platforms. Real-time chat applications allow users to exchange messages instantly without refreshing the page, improving user experience and interaction efficiency.
 <!-- ## Database Table Schema -->
 ## users table
 
